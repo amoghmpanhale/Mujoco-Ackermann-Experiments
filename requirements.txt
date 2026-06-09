@@ -1,0 +1,4 @@
+# pip fallback if you'd rather not use conda (see environment.yml).
+# Tkinter must come from your Python install — it is not a pip package.
+numpy==2.4.6
+matplotlib==3.10.9
